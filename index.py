@@ -1,6 +1,6 @@
 class Login:
     def __init__(self):
-        self.correct_username="vishant"
+        self.correct_username="Alpha"
         self.correct_password="99535110"
         
     def username(self):
@@ -23,4 +23,5 @@ A2=Success()
 if A2.username():
     A2.password()
 else:
+
     print("Login Failed")
